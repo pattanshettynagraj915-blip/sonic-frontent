@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs
+*.log
+log.txt
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# Build output
+dist/
+build/
+.tmp/
+
+# Coverage
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Production files
+*.tgz
+
+# Optional: If using backend folder
+backend/node_modules/
+backend/.env
+backend/dist/
+
+# Optional: If using frontend folder
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# Render / hosting temp files
+render.yaml

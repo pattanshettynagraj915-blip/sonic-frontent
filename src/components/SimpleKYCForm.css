@@ -1,0 +1,517 @@
+/* Simple KYC Form Styles */
+.simple-kyc-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.simple-kyc-content {
+  position: relative;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  max-width: 800px;
+  width: 100%;
+  max-height: 85vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #e5e7eb;
+}
+
+/* Header */
+.simple-kyc-header {
+  padding: 24px 32px;
+  background: #ffffff;
+  border-bottom: 2px solid #e5e7eb;
+  position: relative;
+}
+
+.simple-kyc-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #000000;
+  letter-spacing: -0.025em;
+}
+
+.simple-kyc-header p {
+  margin: 0;
+  color: #374151;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.close-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #d1d5db;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #374151;
+  transition: all 0.2s;
+  font-weight: 600;
+}
+
+.close-button:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+/* Progress Info */
+.upload-progress-info {
+  padding: 20px 32px;
+  background: #f8fafc;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.progress-stats {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+.uploaded-count {
+  font-size: 32px;
+  font-weight: 900;
+  color: #2563eb;
+}
+
+.total-count {
+  font-size: 24px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.progress-label {
+  color: #374151;
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+/* Form */
+.kyc-form {
+  padding: 32px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.documents-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 24px;
+}
+
+/* Document Field */
+.document-field {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.field-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.field-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  color: #000000;
+  font-size: 18px;
+}
+
+.required-asterisk {
+  color: #dc2626;
+  font-weight: 900;
+  font-size: 20px;
+  margin-left: 4px;
+}
+
+.field-info {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.file-formats {
+  font-weight: 600;
+  color: #059669;
+}
+
+.file-size {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.field-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #92400e;
+  font-weight: 600;
+}
+
+/* File Upload Area */
+.file-upload-area {
+  border: 3px solid #d1d5db;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #ffffff;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.file-upload-area:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+  border-style: solid;
+}
+
+.file-upload-area.drag-over {
+  border-color: #059669;
+  background: #ecfdf5;
+  transform: scale(1.01);
+  border-style: solid;
+}
+
+.file-upload-area.has-file {
+  border-color: #059669;
+  background: #ecfdf5;
+  cursor: default;
+  border-style: solid;
+}
+
+.file-upload-area.error {
+  border-color: #dc2626;
+  background: #fef2f2;
+  border-style: solid;
+}
+
+/* Upload Placeholder */
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #374151;
+}
+
+.upload-placeholder svg {
+  color: #2563eb;
+  width: 32px;
+  height: 32px;
+}
+
+.upload-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Uploaded File */
+.uploaded-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.success-icon {
+  color: #059669;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.file-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.file-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-size {
+  font-size: 13px;
+  color: #374151;
+  font-weight: 500;
+}
+
+.remove-file-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #fee2e2;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #dc2626;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.remove-file-btn:hover {
+  background: #fecaca;
+}
+
+/* Field Error */
+.field-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 12px;
+  background: #fef2f2;
+  border: 2px solid #dc2626;
+  border-radius: 8px;
+}
+
+/* General Error */
+.general-error {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background: #fef2f2;
+  border: 3px solid #dc2626;
+  border-radius: 12px;
+  color: #dc2626;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 3px solid #e5e7eb;
+}
+
+.cancel-btn {
+  padding: 14px 24px;
+  border: 3px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  border-color: #9ca3af;
+  background: #f9fafb;
+  color: #111827;
+}
+
+.submit-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+}
+
+.submit-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .simple-kyc-content {
+    margin: 10px;
+    max-height: 95vh;
+  }
+
+  .simple-kyc-header,
+  .upload-progress-info,
+  .kyc-form {
+    padding: 16px 20px;
+  }
+
+  .documents-grid {
+    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .field-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .field-info {
+    gap: 8px;
+  }
+
+  .file-upload-area {
+    padding: 16px;
+    min-height: 60px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .cancel-btn,
+  .submit-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .file-name {
+    max-width: 150px;
+  }
+}
+
+/* Breakpoints for document upload items grid */
+@media (max-width: 1200px) {
+  .documents-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 992px) {
+  .documents-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .documents-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Custom scrollbar for form */
+.kyc-form::-webkit-scrollbar {
+  width: 6px;
+}
+
+.kyc-form::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.kyc-form::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.kyc-form::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

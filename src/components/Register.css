@@ -1,0 +1,473 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  padding: 20px;
+}
+.aaa{
+  color: #092767;
+}
+
+.register-card {
+  background:white;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 800px;
+  position: relative;
+  overflow: visible;
+}
+
+/* Prevent accidental horizontal scroll on small screens */
+.register-card,
+.register-container,
+.register-form {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+.register-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #000 0%, #333 100%);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.register-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #000 0%, #333 100%);
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.register-logo h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #092767;
+  margin: 0;
+}
+
+/* Subheading under SonicKart title */
+.register-subheading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+  margin: 0;
+}
+
+.register-subtitle {
+  color: #666;
+  font-size: 16px;
+  margin: 0;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Improve readability and spacing */
+.form-group {
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 14px;
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-input {
+  width: 100%;
+  padding: 16px;
+  border: 2px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: white;
+  color: #1a1a1a; /* Ensure input text is visible and consistent */
+}
+
+/* Placeholder styling for better readability */
+.form-input::placeholder {
+  color: #9aa1a9;
+  opacity: 1; /* Ensure consistent placeholder visibility across browsers */
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-input.error {
+  border-color: #e74c3c;
+}
+
+.form-input.error:focus {
+  border-color: #e74c3c;
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+/* Normalize number inputs (Latitude/Longitude) to match other fields */
+.form-input[type="number"] {
+  -moz-appearance: textfield; /* Firefox: remove spinners */
+  appearance: textfield; /* Standard */
+}
+
+.form-input[type="number"]::-webkit-outer-spin-button,
+.form-input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none; /* Chrome/Safari: remove spinners */
+  margin: 0;
+}
+
+.form-input:disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 16px;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: #000;
+}
+
+.password-toggle:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.error-text {
+  color: #e74c3c;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.error-message.general {
+  margin-bottom: 16px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+  user-select: none;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.checkbox-container:hover {
+  background-color: #f8f9fa;
+}
+
+.checkbox-container:active {
+  background-color: #e9ecef;
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e5e5e5;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  margin-top: 2px;
+  background-color: #fff;
+}
+
+.custom-checkbox:hover {
+  border-color: #ccc;
+}
+
+.custom-checkbox.checked {
+  background: #000;
+  border-color: #000;
+}
+
+.checkmark-icon {
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.terms-text {
+  cursor: default;
+}
+
+.terms-link {
+  color: #000;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.terms-link:hover {
+  color: #333;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #000 0%, #333 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.register-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.register-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-btn.loading {
+  opacity: 0.8;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.register-footer {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.register-footer p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.switch-link {
+  background: none;
+  border: none;
+  color: #000;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.switch-link:hover {
+  color: #333;
+}
+
+/* Responsive Design */
+@media (min-width: 1024px) {
+  /* Keep content comfortably centered on desktops */
+  .register-card {
+    max-width: 880px;
+  }
+
+  .register-form {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .register-container {
+    padding: 12px;
+  }
+  
+  .register-card {
+    padding: 16px;
+    border-radius: 10px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .register-logo h1 {
+    font-size: 24px;
+  }
+  .register-subheading {
+    font-size: 16px;
+  }
+  
+  .logo-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  /* Ensure inputs and labels are full width and readable */
+  .form-label {
+    font-size: 14px;
+  }
+  .form-input {
+    font-size: 16px;
+    padding: 14px;
+  }
+  .form-input::placeholder {
+    font-size: 15px;
+  }
+  .register-btn {
+    font-size: 16px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 14px;
+  }
+  
+  .form-input {
+    padding: 14px;
+    font-size: 16px;
+  }
+  .form-input::placeholder {
+    font-size: 14px;
+  }
+  
+  .password-toggle {
+    right: 14px;
+  }
+
+  /* Mobile: stack vertically, center buttons, generous tap targets */
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .register-btn {
+    width: 100%;
+    min-height: 48px; /* tap target */
+    border-radius: 10px;
+  }
+}
+
+/* Landscape mobile tweaks (e.g., 568–812px width but low height) */
+@media (max-height: 420px) and (max-width: 812px) {
+  .register-container {
+    align-items: flex-start;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .register-card {
+    padding: 12px;
+  }
+  .register-form {
+    gap: 12px;
+  }
+}
+
+/* Fix iOS Safari 100vh issues and ensure scrolling on mobile */
+.register-container {
+  height: -webkit-fill-available;
+}
+.register-card {
+  max-height: 100vh;
+}
+@supports (-webkit-touch-callout: none) {
+  .register-card {
+    max-height: -webkit-fill-available;
+  }
+}
+
+/* Ensure page can scroll if content overflows on small screens */
+html, body {
+  overscroll-behavior-y: none;
+}
