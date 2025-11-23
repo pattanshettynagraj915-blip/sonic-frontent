@@ -9,7 +9,8 @@ import {
   ChevronLeft,
   ChevronRight,
   LogOut,
-  Shield
+  Shield,
+  FolderTree
 } from 'lucide-react';
 import './AdminSidebar.css';
 
@@ -18,6 +19,7 @@ const AdminSidebar = ({ activeTab, setActiveTab, collapsed, setCollapsed, onLogo
     { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { id: 'vendors', label: 'Vendors', icon: Users },
     { id: 'products', label: 'Products', icon: Package },
+    { id: 'categories', label: 'Categories', icon: FolderTree },
     { id: 'inventory', label: 'Inventory', icon: Package },
     { id: 'pricing', label: 'Pricing', icon: Settings },
     { id: 'kyc', label: 'KYC Review', icon: Shield },

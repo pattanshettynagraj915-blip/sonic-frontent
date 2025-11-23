@@ -12,6 +12,7 @@ import AdminVendors from './components/AdminVendors';
 import AdminPayouts from './components/AdminPayouts';
 import AdminInventoryManagement from './components/AdminInventoryManagement';
 import AdminProducts from './components/AdminProducts';
+import AdminCategoriesManagement from './components/AdminCategoriesManagement';
 import AdminKYCReview from './components/AdminKYCReview';
 import AdminPricing from './components/AdminPricing';
 import AdminOrders from './components/AdminOrders';
@@ -266,6 +267,8 @@ const AppContent = () => {
         return <AdminKYCReview />;
       case 'products':
         return <AdminProducts />;
+      case 'categories':
+        return <AdminCategoriesManagement />;
       case 'orders':
         return <AdminOrders />;
       case 'reports':
